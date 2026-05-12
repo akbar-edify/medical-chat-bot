@@ -1,2 +1,2 @@
 # medical-chat-bot
-Medica Chatbot
+Medical Chatbot
